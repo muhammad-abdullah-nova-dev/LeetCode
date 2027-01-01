@@ -261,6 +261,7 @@ Happy Coding! 💻
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/muhammad-abdullah-nova-dev/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/muhammad-abdullah-nova-dev/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/muhammad-abdullah-nova-dev/LeetCode/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/muhammad-abdullah-nova-dev/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/muhammad-abdullah-nova-dev/LeetCode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/muhammad-abdullah-nova-dev/LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -828,4 +829,8 @@ Happy Coding! 💻
 |  |
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/muhammad-abdullah-nova-dev/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/muhammad-abdullah-nova-dev/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
